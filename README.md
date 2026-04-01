@@ -5,7 +5,7 @@ This project presents a comprehensive network design for a residential environme
 
 ## Visual Topologies
 ### Physical Layout (Draw.io)
-![Physical Topology](Physical_Topology.png)
+<img src="Physical_Topology.png" width="600">
 
 ### Logical Layout (Cisco Packet Tracer)
 ![Logical Topology](Logical_Topology.png)
