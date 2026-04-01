@@ -1,0 +1,104 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="qsKqIzyqEK_rbnqdyVLT">
+    <mxGraphModel dx="983" dy="521" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="ABegV1n2xxf2ZVr4SR8H-88" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="452.358455698418" width="724.8033316097776" x="116.00333419511121" y="175" as="geometry" />
+        </mxCell>
+        <mxCell id="ABegV1n2xxf2ZVr4SR8H-5" parent="ABegV1n2xxf2ZVr4SR8H-88" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;size=90;fillColor=#EDEDED;strokeColor=#E3E3E3;shadow=1;rotation=10;verticalAlign=top;" value="" vertex="1">
+          <mxGeometry height="316.2" width="680.23" x="22.2866658048888" y="79.49999999999999" as="geometry" />
+        </mxCell>
+        <mxCell id="ABegV1n2xxf2ZVr4SR8H-13" parent="ABegV1n2xxf2ZVr4SR8H-88" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;size=90;fillColor=#B3B3B3;strokeColor=#E3E3E3;shadow=1;rotation=15;fontStyle=1;verticalAlign=top;horizontal=1;labelPosition=center;verticalLabelPosition=middle;align=center;" value="Basement" vertex="1">
+          <mxGeometry height="120" width="267.8" x="132.2866658048888" y="69.8" as="geometry" />
+        </mxCell>
+        <mxCell id="ABegV1n2xxf2ZVr4SR8H-14" parent="ABegV1n2xxf2ZVr4SR8H-88" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;size=90;fillColor=#B3B3B3;strokeColor=#E3E3E3;shadow=1;rotation=15;fontStyle=1;verticalAlign=bottom;labelPosition=center;verticalLabelPosition=middle;align=center;" value="My bedroom" vertex="1">
+          <mxGeometry height="120" width="267.8" x="42.33666580488881" y="205.7" as="geometry" />
+        </mxCell>
+        <mxCell id="ABegV1n2xxf2ZVr4SR8H-15" parent="ABegV1n2xxf2ZVr4SR8H-88" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;size=90;fillColor=#B3B3B3;strokeColor=#E3E3E3;shadow=1;rotation=15;verticalAlign=top;labelPosition=center;verticalLabelPosition=middle;align=center;fontStyle=1" value="Living room" vertex="1">
+          <mxGeometry height="120" width="267.8" x="412.2866658048888" y="145.7" as="geometry" />
+        </mxCell>
+        <mxCell id="ABegV1n2xxf2ZVr4SR8H-16" parent="ABegV1n2xxf2ZVr4SR8H-88" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;size=90;fillColor=#B3B3B3;strokeColor=#E3E3E3;shadow=1;rotation=15;fontStyle=1;verticalAlign=top;" value="Hallway" vertex="1">
+          <mxGeometry height="120" width="267.8" x="302.2866658048888" y="275.7" as="geometry" />
+        </mxCell>
+        <mxCell id="ABegV1n2xxf2ZVr4SR8H-17" parent="ABegV1n2xxf2ZVr4SR8H-88" style="image;html=1;image=img/lib/clip_art/networking/Wireless_Router_128x128.png" value="" vertex="1">
+          <mxGeometry height="80" width="80" x="202.2866658048888" y="79.49999999999999" as="geometry" />
+        </mxCell>
+        <mxCell id="ABegV1n2xxf2ZVr4SR8H-18" parent="ABegV1n2xxf2ZVr4SR8H-88" style="image;html=1;image=img/lib/clip_art/computers/Laptop_128x128.png;fontStyle=4" value="" vertex="1">
+          <mxGeometry height="50" width="80" x="102.2866658048888" y="225.7" as="geometry" />
+        </mxCell>
+        <mxCell id="ABegV1n2xxf2ZVr4SR8H-22" parent="ABegV1n2xxf2ZVr4SR8H-88" style="image;aspect=fixed;perimeter=ellipsePerimeter;html=1;align=center;shadow=0;dashed=0;spacingTop=3;image=img/lib/active_directory/cell_phone.svg;" value="" vertex="1">
+          <mxGeometry height="54.76" width="23" x="222.2866658048888" y="243.3" as="geometry" />
+        </mxCell>
+        <mxCell id="ABegV1n2xxf2ZVr4SR8H-25" parent="ABegV1n2xxf2ZVr4SR8H-88" style="image;html=1;image=img/lib/clip_art/computers/Printer_128x128.png" value="" vertex="1">
+          <mxGeometry height="50" width="80" x="547.2866658048888" y="180.7" as="geometry" />
+        </mxCell>
+        <mxCell id="ABegV1n2xxf2ZVr4SR8H-26" parent="ABegV1n2xxf2ZVr4SR8H-88" style="image;html=1;image=img/lib/clip_art/networking/Ip_Camera_128x128.png" value="" vertex="1">
+          <mxGeometry height="40" width="50" x="402.2866658048888" y="300.46" as="geometry" />
+        </mxCell>
+        <mxCell id="ABegV1n2xxf2ZVr4SR8H-38" parent="ABegV1n2xxf2ZVr4SR8H-88" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Laptop&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="20" width="60" x="82.2866658048888" y="273.08" as="geometry" />
+        </mxCell>
+        <mxCell id="ABegV1n2xxf2ZVr4SR8H-66" edge="1" parent="ABegV1n2xxf2ZVr4SR8H-88" source="ABegV1n2xxf2ZVr4SR8H-42" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.25;entryDx=0;entryDy=0;endArrow=none;endFill=0;fillColor=#0050ef;strokeColor=#001DBC;" target="ABegV1n2xxf2ZVr4SR8H-44">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ABegV1n2xxf2ZVr4SR8H-42" parent="ABegV1n2xxf2ZVr4SR8H-88" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Wireless router&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="236.18666580488878" y="159.8" as="geometry" />
+        </mxCell>
+        <mxCell id="ABegV1n2xxf2ZVr4SR8H-44" parent="ABegV1n2xxf2ZVr4SR8H-88" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Printer" vertex="1">
+          <mxGeometry height="30" width="60" x="557.2866658048888" y="225.7" as="geometry" />
+        </mxCell>
+        <mxCell id="ABegV1n2xxf2ZVr4SR8H-45" parent="ABegV1n2xxf2ZVr4SR8H-88" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Mobile phone" vertex="1">
+          <mxGeometry height="30" width="60" x="172.2866658048888" y="285.7" as="geometry" />
+        </mxCell>
+        <mxCell id="ABegV1n2xxf2ZVr4SR8H-46" parent="ABegV1n2xxf2ZVr4SR8H-88" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Security camera" vertex="1">
+          <mxGeometry height="30" width="60" x="406.1866658048888" y="345.7" as="geometry" />
+        </mxCell>
+        <mxCell id="ABegV1n2xxf2ZVr4SR8H-69" edge="1" parent="ABegV1n2xxf2ZVr4SR8H-88" source="ABegV1n2xxf2ZVr4SR8H-48" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;endArrow=none;endFill=0;fillColor=#a20025;strokeColor=#FF0000;" target="ABegV1n2xxf2ZVr4SR8H-17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ABegV1n2xxf2ZVr4SR8H-48" parent="ABegV1n2xxf2ZVr4SR8H-88" style="outlineConnect=0;dashed=0;verticalLabelPosition=middle;verticalAlign=middle;align=center;html=1;shape=mxgraph.aws3.internet;fillColor=#E6E6E6;gradientColor=none;shadow=1;labelPosition=center;textShadow=1;rotation=0;" value="&lt;b&gt;Internet&lt;/b&gt;" vertex="1">
+          <mxGeometry height="79.5" width="139.5" x="392.2866658048888" as="geometry" />
+        </mxCell>
+        <mxCell id="ABegV1n2xxf2ZVr4SR8H-61" parent="ABegV1n2xxf2ZVr4SR8H-88" style="outlineConnect=0;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;shape=mxgraph.aws3.fire_tv;fillColor=#5294CF;gradientColor=none;" value="" vertex="1">
+          <mxGeometry height="45" width="55" x="492.2866658048888" y="165.7" as="geometry" />
+        </mxCell>
+        <mxCell id="ABegV1n2xxf2ZVr4SR8H-62" parent="ABegV1n2xxf2ZVr4SR8H-88" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="TV" vertex="1">
+          <mxGeometry height="20" width="60" x="471.7866658048888" y="210.7" as="geometry" />
+        </mxCell>
+        <mxCell id="ABegV1n2xxf2ZVr4SR8H-65" edge="1" parent="ABegV1n2xxf2ZVr4SR8H-88" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.364;entryY=0.222;entryDx=0;entryDy=0;entryPerimeter=0;endArrow=none;endFill=0;fillColor=#0050ef;strokeColor=#001DBC;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="282.2866658048888" y="109.71" as="sourcePoint" />
+            <mxPoint x="502.3066658048888" y="165.7" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ABegV1n2xxf2ZVr4SR8H-67" edge="1" parent="ABegV1n2xxf2ZVr4SR8H-88" source="ABegV1n2xxf2ZVr4SR8H-42" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;fillColor=#60a917;strokeColor=#2D7600;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="266.2866658048888" y="216.7" />
+              <mxPoint x="402.2866658048888" y="216.7" />
+              <mxPoint x="402.2866658048888" y="325.7" />
+            </Array>
+            <mxPoint x="402.2866658048888" y="325.7" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ABegV1n2xxf2ZVr4SR8H-79" edge="1" parent="ABegV1n2xxf2ZVr4SR8H-88" source="ABegV1n2xxf2ZVr4SR8H-73" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.75;entryDx=0;entryDy=0;dashed=1;endArrow=none;endFill=0;curved=1;" target="ABegV1n2xxf2ZVr4SR8H-17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ABegV1n2xxf2ZVr4SR8H-73" parent="ABegV1n2xxf2ZVr4SR8H-88" style="sketch=0;aspect=fixed;pointerEvents=1;shadow=0;dashed=0;html=1;strokeColor=none;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;align=center;fillColor=#00188D;shape=mxgraph.mscae.enterprise.wireless_connection;direction=north;" value="" vertex="1">
+          <mxGeometry height="25.2" width="30" x="144.68666580488883" y="208.09999999999997" as="geometry" />
+        </mxCell>
+        <mxCell id="ABegV1n2xxf2ZVr4SR8H-80" edge="1" parent="ABegV1n2xxf2ZVr4SR8H-88" source="ABegV1n2xxf2ZVr4SR8H-75" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.25;entryY=1;entryDx=0;entryDy=0;dashed=1;endArrow=none;endFill=0;curved=1;" target="ABegV1n2xxf2ZVr4SR8H-17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ABegV1n2xxf2ZVr4SR8H-75" parent="ABegV1n2xxf2ZVr4SR8H-88" style="sketch=0;aspect=fixed;pointerEvents=1;shadow=0;dashed=0;html=1;strokeColor=none;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;align=center;fillColor=#00188D;shape=mxgraph.mscae.enterprise.wireless_connection;direction=north;" value="" vertex="1">
+          <mxGeometry height="25.2" width="30" x="202.28666580488886" y="218.09999999999997" as="geometry" />
+        </mxCell>
+        <mxCell id="ABegV1n2xxf2ZVr4SR8H-81" parent="ABegV1n2xxf2ZVr4SR8H-88" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#B3B3B3;align=left;verticalAlign=middle;rounded=0;glass=0;" value="&lt;b&gt;Red = Fiber Optic&lt;/b&gt;&lt;div&gt;&lt;b&gt;Blue = Ethernet (Cat 6)&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;Green = PoE&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;Dashed = Wireless (Wi-Fi)&lt;/b&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="180" x="32.2866658048888" y="375.7" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
