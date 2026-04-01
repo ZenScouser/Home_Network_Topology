@@ -37,5 +37,5 @@ To maintain high security for this network, the following methods were implement
    * **Reasoning:** Credentials are never stored in "Plain Text" within configuration files or documentation. The password manager utilizes **AES-256 bit encryption** and requires Multi-Factor Authentication (MFA) to access the vault, ensuring only the network administrator can retrieve sensitive keys.
 
 ## Verification
-* **Connectivity:** Verified via successful `ping` tests from the Laptop to the Printer and Camera.
+* **Connectivity:** Verified via successful `ping` tests between all devices.
 * **DHCP:** Smartphone successfully leased an IP within the assigned range.
